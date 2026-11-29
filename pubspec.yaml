@@ -25,7 +25,7 @@ dependencies:
   aud_midi_network: ^1.0.0
   aud_midi_standard: ^1.0.0
   aud_midi_web: ^1.0.0
-  aud_midi_windows: ^1.0.0
+  aud_midi_windows: ^1.2.1
 
 dev_dependencies:
   dna_audanika: ^0.1.0
