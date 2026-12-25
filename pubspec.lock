@@ -37,10 +37,10 @@ packages:
     dependency: "direct main"
     description:
       name: aud_midi_android
-      sha256: "8a6cf40fc7b713ac9b5721facfe5c4f1569649eb5cc5cc319c1a77d8199d6f1c"
+      sha256: "32dd101b7693e3f217221a7e9fb89a6e8ef61e81050cd1f712748732f5ad83b1"
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.0"
+    version: "1.0.1"
   aud_midi_apple:
     dependency: "direct main"
     description:

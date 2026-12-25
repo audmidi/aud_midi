@@ -1,6 +1,6 @@
 name: aud_midi
 description: "MIDI for Dart and Flutter apps on iOS, macOS, Android, Windows, Linux and the web: USB, Bluetooth LE, virtual and network MIDI in a MIDI isolate"
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/audmidi/aud_midi
 repository: https://github.com/audmidi/aud_midi
 topics:
@@ -18,7 +18,7 @@ workspace:
   - example/cli
 
 dependencies:
-  aud_midi_android: ^1.0.0
+  aud_midi_android: ^1.0.1
   aud_midi_apple: ^1.0.0
   aud_midi_core: ^1.0.0
   aud_midi_linux: ^1.0.0
