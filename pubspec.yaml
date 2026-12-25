@@ -18,7 +18,7 @@ workspace:
   - example/cli
 
 dependencies:
-  aud_midi_android: ^1.0.0
+  aud_midi_android: ^1.0.1
   aud_midi_apple: ^1.0.0
   aud_midi_core: ^1.0.0
   aud_midi_linux: ^1.0.0
